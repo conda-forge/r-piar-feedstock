@@ -3,7 +3,7 @@
 
 package:
   name: r-piar
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d66599135f2f2cb2fcdba714253ee38b286370475662a65827e5c195c1c199d0
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
